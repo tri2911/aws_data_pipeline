@@ -1,5 +1,7 @@
 # Vietnam Air Quality Data Pipeline
 
+> **Learning Note:** This project was learned from **AIO2025** as a hands-on exercise to understand how to build and operate a cloud data project on AWS.
+
 End-to-end AWS data pipeline for collecting, processing, and analyzing air quality data from 5 Vietnamese provinces using Medallion architecture (Bronze → Silver → Gold).
 
 ![ETL Pipeline Architecture](https://res.cloudinary.com/dptjhpkmv/image/upload/v1776009361/AWS-Project-CLF-Trang-2.drawio_1_im4ck4.png)
@@ -9,6 +11,7 @@ End-to-end AWS data pipeline for collecting, processing, and analyzing air quali
 ## 📋 Table of Contents
 
 - [Architecture Overview](#architecture-overview)
+- [Learning Note](#learning-note)
 - [Data Sources](#data-sources)
 - [S3 Folder Structure](#s3-folder-structure)
 - [System Components](#system-components)
@@ -16,6 +19,13 @@ End-to-end AWS data pipeline for collecting, processing, and analyzing air quali
 - [Installation & Deployment](#installation--deployment)
 - [Data Quality Checks](#data-quality-checks)
 - [Technical Notes](#technical-notes)
+
+---
+
+## Learning Note
+
+This repository is a learning/practice project from **AIO2025**.  
+Its main goal is to practice cloud data engineering workflow on AWS (S3, Lambda, Glue, Step Functions, Athena, and SNS).
 
 ---
 
